@@ -4,17 +4,17 @@
     "url": "https://www.jonathanlapierre.ca",
     "icon": "https://icons.duckduckgo.com/ip3/www.jonathanlapierre.ca.ico",
     "slug": "perso-website",
-    "status": "down",
-    "uptime": "65.94%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "status": "up",
+    "uptime": "65.93%",
+    "uptimeDay": "85.01%",
+    "uptimeWeek": "97.86%",
+    "uptimeMonth": "99.51%",
     "uptimeYear": "16.09%",
-    "time": 313,
-    "timeDay": 98,
-    "timeWeek": 237,
-    "timeMonth": 279,
-    "timeYear": 290,
+    "time": 312,
+    "timeDay": 138,
+    "timeWeek": 235,
+    "timeMonth": 277,
+    "timeYear": 289,
     "dailyMinutesDown": {
       "2026-10-30": 139,
       "2026-10-29": 1440,
@@ -323,7 +323,7 @@
       "2025-12-30": 1440,
       "2025-12-29": 1440,
       "2025-12-28": 1440,
-      "2026-12-27": 0
+      "2026-12-27": 216
     }
   },
   {
@@ -331,17 +331,17 @@
     "url": "https://www.famillelapierre.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.famillelapierre.com.ico",
     "slug": "perso-website-2",
-    "status": "down",
-    "uptime": "63.76%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "status": "up",
+    "uptime": "63.75%",
+    "uptimeDay": "85.03%",
+    "uptimeWeek": "97.86%",
+    "uptimeMonth": "99.51%",
     "uptimeYear": "16.09%",
-    "time": 350,
-    "timeDay": 103,
-    "timeWeek": 234,
-    "timeMonth": 288,
-    "timeYear": 316,
+    "time": 349,
+    "timeDay": 157,
+    "timeWeek": 237,
+    "timeMonth": 287,
+    "timeYear": 315,
     "dailyMinutesDown": {
       "2026-10-30": 139,
       "2026-10-29": 1440,
@@ -650,7 +650,7 @@
       "2025-12-30": 1440,
       "2025-12-29": 1440,
       "2025-12-28": 1440,
-      "2026-12-27": 0
+      "2026-12-27": 216
     }
   }
 ]
