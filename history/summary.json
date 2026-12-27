@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.jonathanlapierre.ca.ico",
     "slug": "perso-website",
     "status": "up",
-    "uptime": "65.87%",
+    "uptime": "65.89%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "16.05%",
-    "time": 316,
-    "timeDay": 334,
-    "timeWeek": 281,
-    "timeMonth": 289,
-    "timeYear": 300,
+    "time": 315,
+    "timeDay": 160,
+    "timeWeek": 265,
+    "timeMonth": 286,
+    "timeYear": 292,
     "dailyMinutesDown": {
       "2026-10-30": 139,
       "2026-10-29": 1440,
@@ -322,8 +322,7 @@
       "2025-12-31": 1440,
       "2025-12-30": 1440,
       "2025-12-29": 1440,
-      "2025-12-28": 1440,
-      "2025-12-27": 484
+      "2025-12-28": 1440
     }
   },
   {
@@ -332,16 +331,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.famillelapierre.com.ico",
     "slug": "perso-website-2",
     "status": "up",
-    "uptime": "63.65%",
+    "uptime": "63.68%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "16.03%",
+    "uptimeYear": "16.05%",
     "time": 353,
-    "timeDay": 331,
-    "timeWeek": 276,
-    "timeMonth": 299,
-    "timeYear": 330,
+    "timeDay": 168,
+    "timeWeek": 261,
+    "timeMonth": 297,
+    "timeYear": 321,
     "dailyMinutesDown": {
       "2026-10-30": 139,
       "2026-10-29": 1440,
@@ -649,8 +648,7 @@
       "2025-12-31": 1440,
       "2025-12-30": 1440,
       "2025-12-29": 1440,
-      "2025-12-28": 1440,
-      "2025-12-27": 483
+      "2025-12-28": 1440
     }
   }
 ]
